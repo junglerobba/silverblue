@@ -14,8 +14,7 @@ FROM ${BASE_IMAGE_REGISTRY}/${BASE_IMAGE}:${BASE_IMAGE_VERSION}
 
 RUN rpm-ostree install \
 	nix nix-daemon \
-	steam-devices \
-	git-credential-libsecret git-email
+	steam-devices
 
 RUN rpm-ostree override remove \
 	firefox \
